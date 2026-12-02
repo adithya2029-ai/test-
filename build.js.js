@@ -1,3 +1,4 @@
+const TAX_RATE = 0.18; // 18% GST
 // Updated GST calculation module
 100%
 // Form: show a thank-you message
